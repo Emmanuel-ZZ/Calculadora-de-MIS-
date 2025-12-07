@@ -1,0 +1,48 @@
+Asignación de Salas de Conferencias
+En un edificio con salas adyacentes, queremos programar reuniones simultáneas sin que el ruido interfiera entre salas contiguas.
+
+SalaA: SalaB,SalaC
+SalaB: SalaA,SalaC,SalaD
+SalaC: SalaA,SalaB,SalaD,SalaE
+SalaD: SalaB,SalaC,SalaE,SalaF
+SalaE: SalaC,SalaD,SalaF
+SalaF: SalaD,SalaE,SalaG
+SalaG: SalaF
+
+Red Social
+En una red social, buscamos el grupo más grande de personas donde ninguna sea amiga directa de otra (útil para formar comités imparciales).
+
+Ana: Carlos,Maria
+Carlos: Ana,Maria,Juan
+Maria: Ana,Carlos,Juan,Luis
+Luis: Maria
+Juan: Carlos,Maria,Luis
+Luis: Maria,Juan,Elena
+Elena: Luis,Pedro
+Pedro: Elena
+
+
+                          Red de Sensores Inalámbricos
+Explicación: En una red de sensores donde cada sensor tiene un rango de comunicación, queremos activar el máximo número de sensores sin que interfieran entre sí (sensores adyacentes no pueden estar activos simultáneamente).
+
+1: 2,3
+2: 1,3,4
+3: 1,2,4,5
+4: 2,3,5,6
+5: 3,4,6
+6: 4,5
+
+                                                                              
+Planificación de Robots (Multi-Agent Como mercadolibre, amazon, UPS, etc)
+
+Varios robots en un almacén automatizado quieren moverse al mismo tiempo. 
+Conflicto: Las trayectorias de dos robots se cruzan en el mismo punto de tiempo (riesgo de colisión). 
+Significado del MIS: El número máximo de robots que pueden moverse simultáneamente sin chocar.
+Queremos evitar que choquen
+
+Robot_Rojo: Robot_Azul, Robot_Verde
+Robot_Azul: Robot_Rojo, Robot_Amarillo
+Robot_Verde: Robot_Rojo
+Robot_Amarillo: Robot_Azul
+Robot_Negro: Robot_Blanco
+Robot_Blanco: Robot_Negro
